@@ -1,0 +1,6 @@
+{
+  "name": "Escudo da Verdade",
+  "description": "Aplicativo de devocional e estudo bíblico fundamentado em princípios de firmeza, liderança espiritual, anotações privadas, grifos automáticos em azul e assistência teológica com IA Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
